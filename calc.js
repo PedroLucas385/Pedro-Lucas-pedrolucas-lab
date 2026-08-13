@@ -1,2 +1,2 @@
-function juros(c, i) { return (c * i)/15; }
+function juros(c, i) { return (c * i)/10; }
 // calculo de juros
